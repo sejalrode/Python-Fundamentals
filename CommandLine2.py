@@ -1,0 +1,18 @@
+import sys
+
+def main():
+    print("Number of command line arguments are : ",len(sys.argv))
+    print("Datatype of argv is : ",type(sys.argv))
+    print("First command line argument is : ",sys.argv[0])
+    print("Second command line argument is : ",sys.argv[1])
+    print("Third command line argument is : ",sys.argv[2])
+    print("Forth command line argument is : ",sys.argv[3])
+
+if __name__ == "__main__":
+    main()
+
+
+
+#C:\Users\Shivam\OneDrive\Desktop\Python_Marvellous>python CommandLine2.py AI Pune 21
+
+#C:\Users\Shivam\OneDrive\Desktop\Python_Marvellous>python CommandLine2.py AI Pune
